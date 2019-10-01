@@ -11,7 +11,7 @@ Well, I suspect that you are interested in UX design as a career - so I will hel
 
 - about ux: Psychology of everyday things (have you ever felt frustrated by any product, what/when/why?) 
 - about the course: learning objectives and grading rubrics, and assignment/project
-- about yourself + classmates (please complete the survey)
+- about yourself + classmates -- please complete the survey, [here](https://forms.gle/97rDHQ8kqK1aygEo8)
 - about the instructor
 
 ----
