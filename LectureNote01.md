@@ -1,9 +1,9 @@
 # Week01 Agenda:
-1. introduction
-2. ux, 10-heuristics
-3. web publication
-4. assignment01
-5. reference + advanced topics
+1. Introduction
+2. UX, 10-heuristics
+3. Web publication
+4. Assignment01
+5. Reference + advanced topics
 
 ----
 ## 1. introduction
@@ -19,7 +19,7 @@ Well, I suspect that you are interested in UX design as a career - so I will hel
 ## 2. UX Principle/ Heuristics
 We will discuss how we can evaluate a certain product/system/software(web/app) or even document/writing about its user experience: good or bad - how we can communicate with other people the reason behind such evaluation.
 
-readings: Nielson's 10-heuristics
+readings: Nielson's 10-heuristics https://www.nngroup.com/articles/ten-usability-heuristics/
 
 ----
 
@@ -55,7 +55,29 @@ Heuristic Evaluation [rubrics](https://drive.google.com/open?id=1oxr_PpL0Jm50jVE
 
 ---
 
-## 5. reference + advanced topics
+## 5. Reference + advanced topics
+* Design of Everyday Things Ch.1 (D. Norman) http://pages.ucsd.edu/~mboyle/COGS1/readings/Norman-COGS1-The%20Psychopathology-of-Everyday-Things.pdf
+* User Experience Careers (S. Farrell & J. Nielsen) https://media.nngroup.com/media/reports/free/User_Experience_Careers.pdf
+* How to conduct a heuristic evaluation by NNgroup
+https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
+* 10 tips on how to conduct heuristic evaluation by V. Batchu
+https://medium.muz.li/10-tips-on-how-to-conduct-a-perfect-heuristic-evaluation-ae5f8f4b3257
+* How to conduct heuristic evaluation by Interaction Deisgn Foundation
+https://www.interaction-design.org/literature/article/heuristic-evaluation-how-to-conduct-a-heuristic-evaluation
+* Template by Rutger University’s
+http://aspoerri.comminfo.rutgers.edu/Teaching/InfoVisOnline/HEtemplate.doc
+* Some more templates suggested by V. Batchu
+https://www.sampletemplates.com/business-templates/heuristic-evaluation-template.html
+* Severity Ratings for Usabiltiy Problems by NNgroup 
+https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/
+* Severity rating decision tree (from userfocus by Dr. David Travis) 
+https://www.userfocus.co.uk/articles/prioritise.html
+* Review of severity ratings 
+https://medium.com/@courtneyjordan/every-expert-has-a-severity-scale-which-is-most-effective-2eeb3e2f21ad
+
+* (Advanced topic: rater’s inter-relibability issue on severity ratings) 
+https://www.usability.gov/get-involved/blog/2005/10/judging-the-severity-of-usability-issues.html
+
 
 ---
 
