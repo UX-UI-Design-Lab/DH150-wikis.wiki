@@ -1,4 +1,4 @@
-# Week02 Agenda:
+# Week03 Agenda:
 ***
 1. Definition: Usability & Usability Testing(UT)
 2. Demo: Moderating UT, Screen_capture video
@@ -42,23 +42,23 @@ Effective vs. Efficient https://www.insightsquared.com/blog/effectiveness-vs-eff
 Handbook of Usability testing (D. Chisnell & J. Rubin)
 
 ### Reference by topics:
-* About Usability testing:
- UX research and UT, https://youtu.be/QD-clxkLnrE
+#### About Usability testing: 
+* https://youtu.be/QD-clxkLnrE
 
-* About Moderator:
- http://www.usability.gov/get-involved/blog/2013/04/moderating-usability-tests.html
- http://www1.us.elsevierhealth.com/books.elsevier/companionsites/morgankauffmann/Dumas/useability/interaction_2.html
- How (much) to Intervene in a Usability Testing Session http://www.htamler.com/papers/intervene/
+#### About Moderator:
+* http://www.usability.gov/get-involved/blog/2013/04/moderating-usability-tests.html
+* http://www1.us.elsevierhealth.com/books.elsevier/companionsites/morgankauffmann/Dumas/useability/interaction_2.html
+* How (much) to Intervene in a Usability Testing Session http://www.htamler.com/papers/intervene/
 
-* About participants:
- https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
+#### About participants:
+* https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/
 
-* About Questionnaire:
- http://www.nedarc.org/media/pdf/survey_survey_design.pdf
+#### About Questionnaire:
+* http://www.nedarc.org/media/pdf/survey_survey_design.pdf
 
-* About measuring user satisfaction:
- SUS (System Usability Scale) © Digital Equipment Cooperation http://www.martintall.com/docs/ibmform.pdf
- CUSQ (Computer Usability Satisfaction Questionnaire) © IBM http://www.martintall.com/docs/ibmform.pdf
- Product Reaction Cards © Microsoft https://elearn.uni-sofia.bg/pluginfile.php/55103/mod_resource/content/0/Resources/Systems_Evaluation/DesirabilityToolkit.doc | https://www.nngroup.com/articles/microsoft-desirability-toolkit/
+#### About measuring user satisfaction:
+* SUS (System Usability Scale) © Digital Equipment Cooperation http://www.martintall.com/docs/ibmform.pdf
+* CUSQ (Computer Usability Satisfaction Questionnaire) © IBM http://www.martintall.com/docs/ibmform.pdf
+* Product Reaction Cards © Microsoft https://elearn.uni-sofia.bg/pluginfile.php/55103/mod_resource/content/0/Resources/Systems_Evaluation/DesirabilityToolkit.doc | https://www.nngroup.com/articles/microsoft-desirability-toolkit/
 
 
