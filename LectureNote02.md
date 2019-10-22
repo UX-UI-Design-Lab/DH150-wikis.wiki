@@ -39,7 +39,7 @@ Effective vs. Efficient https://www.insightsquared.com/blog/effectiveness-vs-eff
 ### General Reference:
 * A practical Guide to Usability Testing, by Dumas & Redish, Ch. 2-5.
 * Moderating Usability testing, by Dumas & Loring,  http://booksite.elsevier.com/9780123739339/
-Handbook of Usability testing (D. Chisnell & J. Rubin)
+* Handbook of Usability testing (D. Chisnell & J. Rubin)
 
 ### Reference by topics:
 #### About Usability testing: 
