@@ -11,7 +11,7 @@
 I want you to share your experience with UT - what went well and what didn't. It would be a good time if you had any question while you prepared and moderated the UT sessions.
 
 ## 2. Look into UT data
-Let's download and pre-process the UT data. The original form we used for the class activity is here (link). And you can download the data by creating Google Sheet. The cleaned data is shared via this link (here).
+Let's download and pre-process the UT data. The original form we used for the class activity is [here](https://drive.google.com/open?id=13SFA4hfC2gIpUIutTMQ_f074u7uuik0Z80U4H2NAHkQ). And you can download the data by creating Google Sheet. The cleaned data is shared via this [link](https://drive.google.com/open?id=1AVmQt9aK9vj8cMI55wSqelSMoVqFUy4g4VDrKoZFY0g).
 
 I want you to think how to analyze the data. What do you think you can talk about with this dataset? How do you think you need to "cook" to make it meaningful? We will review the questions/responses and think about the meaning of the numbers/ Types of measurement. 
 
