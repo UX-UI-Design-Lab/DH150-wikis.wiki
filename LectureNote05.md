@@ -17,6 +17,9 @@ Contextual inquiry is a kind of field research with structured inquiries. But un
 ## References:
 ### user research methods in general
 [IDEO Design kit methods](http://www.designkit.org/methods)
+
 [UX research methods by NNgroup](https://www.nngroup.com/articles/ux-research-cheat-sheet/)
+
 [UX research methods how to guide by NNgroup](https://www.nngroup.com/articles/which-ux-research-methods/)
+
 
