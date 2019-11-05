@@ -45,7 +45,7 @@ http://boxesandarrows.com/analyzing-card-sort-results-with-a-spreadsheet-templat
 https://uxpajournal.org/analyzing-card-sorting-data-using-graph-visualization/
 
 ### Contextual Inquiry
-[Online encyclopedia on Contextual Inquiry, by Interaction Design Foundation][https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/contextual-design]
+[Online encyclopedia on Contextual Inquiry, by Interaction Design Foundation](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/contextual-design)
 
 [Book: Contextual Design by Beyer & Holtzblatt](http://wtf.tw/ref/holtzblatt.pdf)
 
