@@ -1,6 +1,6 @@
 # Week08 Agenda:
 1. Prototype tools & resources
-Sketches: Draw.io, Balsamiq, InVisionApp, MockFlow
+(Sketches: Draw.io, Balsamiq, InVisionApp, MockFlow)
 Interactive: Adobe XD, Sketch, FramerX, Figma, InVision Studio
 
 2. Cognitive walk-through (group review)
