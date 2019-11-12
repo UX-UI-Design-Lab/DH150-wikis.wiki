@@ -37,6 +37,7 @@ https://www.interaction-design.org/literature/article/personas-why-and-how-you-s
 https://theblog.adobe.com/putting-personas-to-work-in-ux-design-what-they-are-and-why-theyre-important/
 https://uxplanet.org/how-to-create-personas-step-by-step-guide-303d7b0d81b4
 https://www.usability.gov/how-to-and-tools/methods/personas.html
+
 [why sometimes persona fails](https://youtu.be/fal4Wylyt3M)
 
 ### about empathy map
