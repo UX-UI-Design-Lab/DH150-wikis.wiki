@@ -1,5 +1,5 @@
 # Week07 Agenda:
-0. Final Project Requirement Review
+0. [Final Project Requirement Review](https://docs.google.com/document/d/1Iv31e0c-QJdSuGia34YK_go7iD43TVS9HsJ0oYhhnKw/edit)
 1. Activity: Sharing your research findings
 2. Activity: Persona, Journey map, Scenario
 3. Activity: GUI components & Wireframing
@@ -33,6 +33,9 @@ https://media.nngroup.com/media/articles/attachments/JMTemplate.pdf
 https://www.nngroup.com/articles/journey-mapping-101/
 
 [c.f., consumer journey map](https://www.nngroup.com/articles/customer-journey-mapping-process/)
+
+### about interface design
+https://asktog.com/atc/principles-of-interaction-design/
 
 
 
