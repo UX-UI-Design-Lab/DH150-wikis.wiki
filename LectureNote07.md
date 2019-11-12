@@ -1,12 +1,11 @@
 # Week08 Agenda:
 1. Prototype tools & resources
-(Sketches: Draw.io, Balsamiq, InVisionApp, MockFlow)
-Interactive: Adobe XD, Sketch, FramerX, Figma, InVision Studio
-
 2. Cognitive walk-through (group review)
 
 ----
 ## Interactive prototyping
+Interactive: Adobe XD, Sketch, FramerX, Figma, InVision Studio
+
 ### NAME of Tool
 #### How to start, create one screen (ex. artboard, contents, ...)
 #### How to draw UI components (head, menu, text, button, and other UI components)
