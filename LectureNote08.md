@@ -12,8 +12,8 @@ You are asked to present a documentation of your design process throughout this 
 * Project title
 * Design problem statement
 * Research: competitor analysis (the original web/app)
-- Heuristic evaluation (general usability heuristics), assignment01 
-- Usability testing & Feedback from the (target) users, assigment02
+** Heuristic evaluation (general usability heuristics), assignment01 
+** Usability testing & Feedback from the (target) users, assigment02
 - Accessibility audits (color contrast) : assignment04
 * Research: re(de)fine the design problem (insights from user’s perspective - desirably with evidence)
 - Contextual Inquiry, assignment05
