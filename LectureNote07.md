@@ -18,7 +18,7 @@ Interactive: Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.go
 ## Cognitive walk-through
 * Review the wireflow from the beginning to the end, following just ONE sequence, step by step.
 * Closely inspect if there were any dead-end -- always make sure to return to the home or provide exit to the top. 
-* Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the screen when the this cancel button is pressed?)
+* Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
 * From the top view, check if there were any pattern that can be optimized for the consistency of the interaction
 
