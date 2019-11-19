@@ -10,8 +10,9 @@ Interactive: Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.go
 * How to draw UI components (head, menu, text, button, and other UI components)
 * How to duplicate the screen
 * How to link from the first screen button to the second screen
-* How to save/document and share
+* How to save/publish and share (by url and/or the embed code)
 
+! Don't forget the purpose of the prototyping -- you want to show your idea for presentation or the user testing. NOT developing the actual product. You can test your ideas with concrete scenarios and later you will filter out the ideas that don't work.
 
 ----
 ## Cognitive walk-through
