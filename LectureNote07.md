@@ -6,12 +6,11 @@
 ## Interactive prototyping
 Interactive: Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
 
-### NAME of Tool
-#### How to start, create one screen (ex. artboard, contents, ...)
-#### How to draw UI components (head, menu, text, button, and other UI components)
-#### How to duplicate the screen
-#### How to link from the first screen button to the second screen
-#### How to save/document and share
+* How to start, create one screen (ex. artboard, contents, ...)
+* How to draw UI components (head, menu, text, button, and other UI components)
+* How to duplicate the screen
+* How to link from the first screen button to the second screen
+* How to save/document and share
 
 
 ----
