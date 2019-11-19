@@ -12,7 +12,7 @@ Interactive: Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.go
 * How to link from the first screen button to the second screen
 * How to save/publish and share (by url and/or the embed code)
 
-! Don't forget the purpose of the prototyping -- you want to show your idea for presentation or the user testing. NOT developing the actual product. You can test your ideas with concrete scenarios and later you will filter out the ideas that don't work.
+! Don't forget the purpose of the prototyping -- you want to show your ideas for the presentation or the user testing as a part of an iterative design process, NOT to develop the actual web/app/product. You can test your ideas with concrete scenarios and later you will filter out the ideas that don't work (in order to test another idea that would better work).
 
 ----
 ## Cognitive walk-through
