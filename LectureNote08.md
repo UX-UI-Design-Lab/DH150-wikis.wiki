@@ -30,5 +30,5 @@ You are asked to present a documentation of your design process throughout this 
 
 
 ## Bootstrap
-https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing
+[demonstration]{https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing}
 
