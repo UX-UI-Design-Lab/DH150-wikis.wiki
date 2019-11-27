@@ -34,7 +34,9 @@ You are asked to present a documentation of your design process throughout this 
 
 ### References
 [Google UX designer interview](https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going)
+
 [Google job interview questions](https://careers.google.com/how-we-hire/interview/#interviews-for-all-roles)
+
 [Google interview process in detail, pod cast](http://googledesignmethod.libsyn.com/website/the-google-ux-hiring-process)
 
 [UX portfolio what to include, by IxD](https://www.interaction-design.org/literature/article/what-is-a-ux-portfolio-and-what-should-it-contain)
@@ -54,15 +56,24 @@ You are asked to present a documentation of your design process throughout this 
 
 #### Final Project
 Student work examples (from 2019S)
+
 Sam Chandra
 
 https://samanthachandra1.wixsite.com/campusclub
 
+Priscilla To
+
 https://bcpriscillato.wixsite.com/chefme
+
+Wenrui Zhang
 
 http://users.design.ucla.edu/~wrzhang/DH150_final/
 
+Qirui Wu
+
 https://wuqirui2016.github.io/dh150/
+
+HSIN-YAO LUNG
 
 https://renee210239.wixsite.com/artroute
 
