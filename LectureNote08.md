@@ -63,19 +63,19 @@ Sam Chandra
 
 Priscilla To
 
-https://bcpriscillato.wixsite.com/chefme
+* https://bcpriscillato.wixsite.com/chefme
 
 Wenrui Zhang
 
-http://users.design.ucla.edu/~wrzhang/DH150_final/
+* http://users.design.ucla.edu/~wrzhang/DH150_final/
 
 Qirui Wu
 
-https://wuqirui2016.github.io/dh150/
+* https://wuqirui2016.github.io/dh150/
 
 HSIN-YAO LUNG
 
-https://renee210239.wixsite.com/artroute
+* https://renee210239.wixsite.com/artroute
 
 
 
