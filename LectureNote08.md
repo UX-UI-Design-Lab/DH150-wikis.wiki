@@ -33,8 +33,36 @@ You are asked to present a documentation of your design process throughout this 
 [demonstration](https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing)
 
 ### References
-Google UX designer interview
-https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going
+[Google UX designer interview](https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going)
+[Google job interview questions](https://careers.google.com/how-we-hire/interview/#interviews-for-all-roles)
+[Google interview process in detail, pod cast](http://googledesignmethod.libsyn.com/website/the-google-ux-hiring-process)
+
+[UX portfolio what to include, by IxD](https://www.interaction-design.org/literature/article/what-is-a-ux-portfolio-and-what-should-it-contain)
+
+[Portfolio How to, by NNgroup](https://www.nngroup.com/articles/ux-design-portfolios/)
+
+[Best Practice Portfolio](https://uxplanet.org/ux-design-portfolios-best-practices-8676e6a72ab)
+
+[Discussion, Advise for students, from Core77](https://www.core77.com/posts/27632/discussion-board-digest-if-i-knew-then-what-i-know-now-hard-earned-advice-for-students-27632)
+[Resume tips, from Core77](https://www.core77.com/posts/27592/Discussion-Board-Digest-Selling-Your-Soul-In-the-Good-Way-Quick-Resume-Tips-for-Designers)
+
+[tips for a successful online portfolio, by smashing magazine](https://www.smashingmagazine.com/2008/03/creating-a-successful-online-portfolio/)
+
+[tips for a successful online portfolio, by design sojourn]http://designsojourn.com/10-essential-tips-for-creating-that-killer-portfolio/
+
+[presentation of the portfolio, AIGA](https://www.aiga.org/portfolio-presenting/)
+
+#### Final Project
+Student work examples (from 2019S)
+https://samanthachandra1.wixsite.com/campusclub
+
+https://bcpriscillato.wixsite.com/chefme
+
+http://users.design.ucla.edu/~wrzhang/DH150_final/
+
+https://wuqirui2016.github.io/dh150/
+
+https://renee210239.wixsite.com/artroute
 
 
 
