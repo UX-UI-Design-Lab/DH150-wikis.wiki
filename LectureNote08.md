@@ -32,3 +32,11 @@ You are asked to present a documentation of your design process throughout this 
 ## Bootstrap
 [demonstration](https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing)
 
+### References
+Google UX designer interview
+https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going
+
+
+
+
+
