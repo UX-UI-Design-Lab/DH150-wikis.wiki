@@ -59,7 +59,7 @@ Student work examples (from 2019S)
 
 Sam Chandra
 
-https://samanthachandra1.wixsite.com/campusclub
+* https://samanthachandra1.wixsite.com/campusclub
 
 Priscilla To
 
