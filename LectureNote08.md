@@ -48,12 +48,14 @@ You are asked to present a documentation of your design process throughout this 
 
 [tips for a successful online portfolio, by smashing magazine](https://www.smashingmagazine.com/2008/03/creating-a-successful-online-portfolio/)
 
-[tips for a successful online portfolio, by design sojourn]http://designsojourn.com/10-essential-tips-for-creating-that-killer-portfolio/
+[tips for a successful online portfolio, by design sojourn](http://designsojourn.com/10-essential-tips-for-creating-that-killer-portfolio/)
 
 [presentation of the portfolio, AIGA](https://www.aiga.org/portfolio-presenting/)
 
 #### Final Project
 Student work examples (from 2019S)
+Sam Chandra
+
 https://samanthachandra1.wixsite.com/campusclub
 
 https://bcpriscillato.wixsite.com/chefme
