@@ -1,5 +1,5 @@
-# Week07 Agenda:
-0. [Final Project Requirement Review](https://docs.google.com/document/d/1Iv31e0c-QJdSuGia34YK_go7iD43TVS9HsJ0oYhhnKw/edit)
+# Agenda:
+
 1. Activity: Sharing your research findings
 2. Activity: Persona, Journey map, Scenario
 3. Activity: GUI components & Wireframing
@@ -17,7 +17,7 @@ I will share some tips how you can interpret the scenario into flow and wirefram
 
 
 ## References:
-### Reference book for final project
+### general
 [Field Guide to Human Centered Design by IDEO.org](http://d1r3w4d5z5a88i.cloudfront.net/assets/guide/Field%20Guide%20to%20Human-Centered%20Design_IDEOorg_English-ee47a1ed4b91f3252115b83152828d7e.pdf)
  
 ### about design thinking 
