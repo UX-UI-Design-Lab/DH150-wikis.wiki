@@ -7,8 +7,6 @@
 
 ---
 
-We will start the final project. We will try to draw insights from contextual inquiry (assignment#5) and practice the design thinking for idea generation and storyboarding.
-
 To start the interaction design, we will understand why it is important to shift your perspective as user's - as a design technique, we will experience persona and user's journey, and scenario. 
 
 I will share some tips how you can interpret the scenario into flow and wireframe - so you can start low-fidelity prototype (wireflow) of your project.
