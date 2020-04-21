@@ -3,7 +3,7 @@
 2. Contextual inquiry (interview & observation in context > consolidation > models)
 3. Activity: Affinity Wall (KJ Method) - (research finding briefing)
 4. Activity: Card Sorting - (key features // menu tree)
-7. Assignment5: contextual Inquiry
+7. Assignment: Interview in context
 
 ---
 Understanding users are not just about user's demographics but also about user's behaviors in the context. The traditional consumer research methods such as focus group interview, survey, interview, diary study, have been well developed to report the consumer's choice/behavior in the market, but they often fails to explain why and how the users would be frustrated at which moment. 
