@@ -1,6 +1,6 @@
 # Agenda:
 
-1. Activity: Sharing your research findings
+1. Sharing your research findings
 2. Activity: Persona, Journey map, Scenario
 3. Activity: GUI components & Wireframing
 4. Activity: Whiteboard Challenge
@@ -11,7 +11,7 @@ To start the interaction design, we will understand why it is important to shift
 
 I will share some tips how you can interpret the scenario into flow and wireframe - so you can start low-fidelity prototype (wireflow) of your project.
 
-(I *may* have some time to introduce you some wireframe tools (Draw.io, Balsamiq, InVisionApp, MockFlow, or else) that can be helpful - but most of these digital tools can be helpful when you work as a team, to share and revise collaboratively. At this moment, I encourage you to "sketch" the flow and screens as many times as possible, draw and revise with whichever tool you feel it convenient -- paper & pencil should  be good enough. ) 
+(I *may* have some time to introduce you some wireframe tools (Draw.io, Balsamiq, InVisionApp, MockFlow, or else) that can be helpful - but most of these digital tools can be helpful when you work as a team, to share and revise collaboratively. At this moment, I encourage you to "sketch" the flow and screens as many times as possible, draw and revise with whichever tool you feel it convenient -- paper & pencil should be good enough. ) 
 
 
 ## References:
