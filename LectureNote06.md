@@ -1,8 +1,8 @@
 # Agenda:
 
-1. Sharing your research findings
-2. Activity: Persona, Journey map, Scenario
-3. Activity: GUI components & Wireframing
+1. Insights from your research findings
+2. Persona, Journey map, Scenario
+3. Demo: GUI components & Wireframing
 4. Activity: Whiteboard Challenge
 
 ---
