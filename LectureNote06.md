@@ -16,7 +16,7 @@ I will share some tips how you can interpret the scenario into flow and wirefram
 
 ## References:
 ### general
-[Field Guide to Human Centered Design by IDEO.org](http://d1r3w4d5z5a88i.cloudfront.net/assets/guide/Field%20Guide%20to%20Human-Centered%20Design_IDEOorg_English-ee47a1ed4b91f3252115b83152828d7e.pdf)
+[Field Guide to Human Centered Design by IDEO.org, p.75-121](http://d1r3w4d5z5a88i.cloudfront.net/assets/guide/Field%20Guide%20to%20Human-Centered%20Design_IDEOorg_English-ee47a1ed4b91f3252115b83152828d7e.pdf)
  
 ### about design thinking 
 https://www.ideou.com/pages/design-thinking
