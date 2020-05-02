@@ -1,6 +1,17 @@
-# Week08 Agenda:
-1. Prototype tools & resources
-2. Cognitive walk-through (group review)
+# Agenda:
+1. Review - from scenario to wireframe
+2. From wireframes to interface design
+3. Activity1: Good & Bad Interface Design
+4. GUI(Graphical User Interface) design principles 
+5. Activity2: Analysis of the bad interface design by Gestalt theory
+6. Understanding Colors 
+7. Activity4: Color Scheme
+8. Color-Accessibility
+9. Activity5: Accessibility audits in Development Tool
+10. Impression test
+
+
+9. Cognitive walk-through (group review)
 
 ----
 ## Prototyping
