@@ -3,8 +3,8 @@
 2. Cognitive walk-through (group review)
 
 ----
-## Interactive prototyping
-Interactive: Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
+## Prototyping
+Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
 
 * How to start, create one screen (ex. artboard, contents, ...)
 * How to draw UI components (head, menu, text, button, and other UI components)
