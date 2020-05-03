@@ -5,16 +5,37 @@
 4. Color-Accessibility, Activity: Accessibility audits in Development Tool
 5. Impression test
 
-. Cognitive walk-through (group review)
+Assignment06: Low-fidelity Prototype (Cognitive walkthrough) 
 
 ----
-#### Review - from scenario to wireframe, From wireframes to interface design
 
+Activity: To start with, I want you to pick one good and one bad web/app graphical interface design.
+(it may be different from the usability - this time, please focus on the visual design.
+- Why do you think it is a good graphic user interface design?
+- Why do you think it is a bad graphic user interface design?
+
+Oftentimes, it can be a matter of personal taste, like "I don't like color Pink" -- but beyond that personal taste or style, there are the some rules we can communicate with. Which kind of visual design principle can be used to improve the graphical user interface design? How can we make the information design easier to understand, friendlier, and more accessible to everyone?
 
 ## GUI(Graphical User Interface) design principles 
 
-### Activity: Good & Bad Interface Design
-### Activity: Analysis of the bad interface design by Gestalt theory
+Here are some principles of Design, especially GUI relevant. 
+* Direct manipulation (Provide one-single interaction point)
+* Affordance (make it suggest what it would do, clickable button)
+* Good impression + Easy to remember (ex. picture-superiority effect)
+* Clear Figure-Background contrast (no figures in background)
+* Make it simple, use the law of grouping (gestalt theory) - by Similarity, Proximity, Closure, Good continuation, Law of Pragnanz, Uniform connectedness
+* Fitt's Law (place the relevant one as big and close)
+* Legibility vs. Readability (Choose the font that can be recognizable and understandable)   
+
+My thoughts in good interface design is first intuitive design - if you can make the interface for the users to understand at the first site, that is the best. But if not, make the interface at least consistent, then it will be easy to learn and easy to remember.
+
+#### Review - from scenario to wireframe, From wireframes to interface design
+Then, I *may* show you how you can convert the wireframe to interface design by coding. 
+1. Be ready with the finalized the contents/text/information
+2. decide the interaction points, apply shapes to the buttons
+3. set the priority of the information - divide the space and allocate info, set margin/gutter
+4. Typographic variation
+5. Color variation
 
 ## Understanding Colors 
 ### Activity: Color Scheme
