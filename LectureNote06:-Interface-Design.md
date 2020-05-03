@@ -30,7 +30,7 @@ Here are some principles of Design, especially GUI relevant.
 My thoughts in good interface design is first intuitive design - if you can make the interface for the users to understand at the first site, that is the best. But if not, make the interface at least consistent, then it will be easy to learn and easy to remember.
 
 #### Review - from scenario to wireframe, From wireframes to interface design
-Then, I *may* show you how you can convert the wireframe to interface design by coding. 
+Then, I *may* show you how you can convert the wireframe to interface design (maybe by coding). 
 1. Be ready with the finalized the contents/text/information
 2. decide the interaction points, apply shapes to the buttons
 3. set the priority of the information - divide the space and allocate info, set margin/gutter
@@ -38,6 +38,13 @@ Then, I *may* show you how you can convert the wireframe to interface design by 
 5. Color variation
 
 ## Understanding Colors 
+On screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use color is not possible. But we will understand color by contrast not by hue. Again, the basic design principle of color usage is keep it simple. 
+
+Basic color theory can be found here:
+Color has three axes, hue + saturation + lightness. You will try to use limited number of hues (less than three). 
+
+
+
 ### Activity: Color Scheme
 
 ## Color-Accessibility
