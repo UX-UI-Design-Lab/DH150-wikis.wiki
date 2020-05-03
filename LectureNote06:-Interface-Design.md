@@ -1,13 +1,9 @@
 # Agenda:
-1. Review - from scenario to wireframe
-2. From wireframes to interface design
-- Activity: Good & Bad Interface Design
+1. From wireframes to interface design
+2. Activity: Good & Bad Interface Design, why?
 3. GUI(Graphical User Interface) design principles 
-- Activity: Analysis of the bad interface design by Gestalt theory
-4. Understanding Colors 
-- Activity: Color Scheme
-5. Color-Accessibility
-- Activity: Accessibility audits in Development Tool
+4. Understanding Colors, Activity: Color Scheme
+5. Color-Accessibility, Activity: Accessibility audits in Development Tool
 6. Impression test
 
 . Cognitive walk-through (group review)
@@ -17,11 +13,11 @@
 
 ## From wireframes to interface design
 
-### Activity: Good & Bad Interface Design
-
 ## GUI(Graphical User Interface) design principles 
 
-#### Activity: Analysis of the bad interface design by Gestalt theory
+### Activity: Good & Bad Interface Design
+
+### Activity: Analysis of the bad interface design by Gestalt theory
 
 ## Understanding Colors 
 ### Activity: Color Scheme
