@@ -38,10 +38,10 @@ Then, I *may* show you how you can convert the wireframe to interface design (ma
 5. Color variation
 
 ## Understanding Colors 
-On screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use color is not possible. But we will understand color by contrast not by hue. Again, the basic design principle of color usage is keep it simple. 
+On screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use colors is not possible. In this course, we will cover the colors only by contrast not by hue. 
 
 Basic color theory can be found here:
-Color has three axes, hue + saturation + lightness. You will try to use limited number of hues (less than three). 
+Color has three axes, hue + saturation + lightness. You will try to use the limited number of hues (less than three, desirably with only one hue). 
 
 
 
@@ -70,4 +70,14 @@ Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/docu
 * Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
 * From the top view, check if there were any pattern that can be optimized for the consistency of the interaction
+
+
+### References
+Meaning of Color & Hue-saturation-lightness
+https://www.smashingmagazine.com/2010/01/color-theory-for-designers-part-1-the-meaning-of-color/
+https://www.smashingmagazine.com/2010/02/color-theory-for-designers-part-2-understanding-concepts-and-terminology/
+
+Create color scheme
+https://www.smashingmagazine.com/2016/04/web-developer-guide-color/
+https://www.smashingmagazine.com/2010/02/color-theory-for-designer-part-3-creating-your-own-color-palettes/
 
