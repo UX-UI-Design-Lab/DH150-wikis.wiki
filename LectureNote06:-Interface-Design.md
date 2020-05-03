@@ -56,6 +56,7 @@ https://color.adobe.com/create
 
 In this adobe color tool, try HSV to test how hue(0-360) and saturation(0-100) works. The Value is another way to call the lightness, but it remaps 0 as black, 100 is the original color (value=100 means lightness=50 in HSL). 
 
+Colors are very useful to communicate the different level of information. It is always better to use less colors -- even effective with just one hue (and variation in lightness). If you use only one hue and make variations, it is called mono-chromatic color scheme. If you use several neighboring colors (within the range that you can see they are closely related, or for example within 60deg in the wheel), it is called analogous color scheme. If you use very different colors (opposite on the color wheel = complementary, 180 rotation from the color wheel), it is called complementary color scheme. You can create your on color scheme, but unless you are very confident what you   
 
 ### Activity: Color Scheme
 
