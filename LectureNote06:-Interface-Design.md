@@ -30,7 +30,7 @@ Here are some principles of Design, especially GUI relevant.
 My thoughts in good interface design is first intuitive design - if you can make the interface for the users to understand at the first site, that is the best. But if not, make the interface at least consistent, then it will be easy to learn and easy to remember.
 
 #### Review - from scenario to wireframe, From wireframes to interface design
-Then, I *may* show you how you can convert the wireframe to interface design (maybe by coding). 
+I *may* show you how you can convert the wireframe to interface design (maybe by coding). 
 1. Be ready with the finalized the contents/text/information
 2. decide the interaction points, apply shapes to the buttons
 3. set the priority of the information - divide the space and allocate info, set margin/gutter
@@ -41,8 +41,20 @@ Then, I *may* show you how you can convert the wireframe to interface design (ma
 On screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use colors is not possible. In this course, we will cover the colors only by contrast not by hue. 
 
 Basic color theory can be found here:
-Color has three axes, hue + saturation + lightness. You will try to use the limited number of hues (less than three, desirably with only one hue). 
+Color has three attributes: hue + saturation + lightness. You will try to use the limited number of hues (less than three, desirably with only one hue). 
 
+https://www.w3schools.com/colors/colors_picker.asp?colorhex=ff0000
+
+Hue is what we usually call as a color, for example what is your favorite color? There are three primary hues - on screen (computer), the hue is a mixture of tiny LED lights Red-Green-Blue. 
+
+In web-coding, hue can be represented by a wheel (360 circle) evenly divide into three (= 120 per each). Starting with Red(0), Green(120), and Blue(240) is coded by degree of rotation. It would be easier for you to remember that Red is 0 because in every culture Red is the first color people can name commonly(other than white-black). Then, the saturation will be amount of intensity you want to show that hue, saturation=0 means no hue (so gray) while saturation=100 means that the hue is fully shown as the original "color". Lightness is how bright the light-LED is on, so lightness=0 means turn-off (black), lightness=50 (the original color's brightness), lightness=100 is full light on (white). 
+
+There are different way to represent colors in computing system (coding) -- RGB (is based ont the LEDs), HSL (hue-saturation-lightness), and CMYK (cyan-magenta-yellow-black is for printing). Lab color system is for physical-scientific way to represent color (standard). 
+
+This color wheel will help you to see what hue-saturation-lightness means. 
+https://color.adobe.com/create
+
+In this adobe color tool, try HSV to test how hue(0-360) and saturation(0-100) works. The Value is another way to call the lightness, but it remaps 0 as black, 100 is the original color (value=100 means lightness=50 in HSL). 
 
 
 ### Activity: Color Scheme
