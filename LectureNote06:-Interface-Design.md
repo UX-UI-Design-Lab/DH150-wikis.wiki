@@ -1,7 +1,7 @@
 # Agenda:
 1. Activity: Good & Bad Interface Design, why?
 2. GUI(Graphical User Interface) design principles 
-3. Understanding Colors, Activity: Color Scheme
+3. Understanding Colors & Color Scheme
 4. Color-Accessibility, Activity: Accessibility audits in Development Tool
 5. Impression test
 
@@ -56,14 +56,39 @@ https://color.adobe.com/create
 
 In this adobe color tool, try HSV to test how hue(0-360) and saturation(0-100) works. The Value is another way to call the lightness, but it remaps 0 as black, 100 is the original color (value=100 means lightness=50 in HSL). 
 
-Colors are very useful to communicate the different level of information. It is always better to use less colors -- even effective with just one hue (and variation in lightness). If you use only one hue and make variations, it is called mono-chromatic color scheme. If you use several neighboring colors (within the range that you can see they are closely related, or for example within 60deg in the wheel), it is called analogous color scheme. If you use very different colors (opposite on the color wheel = complementary, 180 rotation from the color wheel), it is called complementary color scheme. You can create your on color scheme, but unless you are very confident what you   
+Colors are very useful to communicate the different level of information. It is always better to use less colors -- even effective with just one hue (and variation in lightness). If you use only one hue and make variations, it is called mono-chromatic color scheme. If you use several neighboring colors (within the range that you can see they are closely related, or for example within 60deg in the wheel), it is called analogous color scheme. If you use very different colors (opposite on the color wheel = complementary, 180 rotation from the color wheel), it is called complementary color scheme. You can create your on color scheme, but unless you are very confident about the color choices, I want you to keep the color scheme as simple as possible. 
 
-### Activity: Color Scheme
+1. pick one theme color  
+2. test by monochromatic/ analogous/ complementary color scheme [color.adobe.com/create](https://color.adobe.com/create)
+3. test by the keywords [put the search keywords](https://color.adobe.com/explore)
+4. copy the colors (or css code)
+
+### Demo: Color Scheme
+I *may* show how to apply the colors in css background-color and color.
 
 ## Color-Accessibility
+The contrast between colors can influence the web-accessibility -- whether the visual information can be perceived successfully by the broader population of the users. The color-contrast ratio is the important to website is accessible. 
+
+I will explain the terms you may want to get familiar with in terms of web-accessibility, principles, audit process (guideline check, tab-index, screen reader). Some tools you can check the color-contrast. 
+
 ### Activity: Accessibility audits in Development Tool
+1) pick one website (either your UT website or today's bad-design website)
+2) right click > inspect (developer tools will be open)
+3) goto the last tab, "audits" 
+4) leave only the check "accessibility" categories and "mobile", click "generate report"
+5) check if there were any violation of color-contrast (background-text contrast).
+6) write up a short description what you found or how you want to improve.
 
 ## Impression test
+When you have the first screen with GUI design - you may want to check with other people how the interface would be perceived by the impression test. 
+
+<figure class="video_container">
+  <iframe src="https://www.youtube.com/watch?v=X0FG0" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
+
+https://www.nngroup.com/articles/first-impressions-human-automaticity/
+
+https://www.nngroup.com/articles/peak-end-rule/
 
 ## Prototyping
 Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
@@ -86,11 +111,15 @@ Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/docu
 
 
 ### References
-Meaning of Color & Hue-saturation-lightness
+#### Meaning of Color & Hue-saturation-lightness
+
 https://www.smashingmagazine.com/2010/01/color-theory-for-designers-part-1-the-meaning-of-color/
+
 https://www.smashingmagazine.com/2010/02/color-theory-for-designers-part-2-understanding-concepts-and-terminology/
 
-Create color scheme
+#### Create color scheme
+
 https://www.smashingmagazine.com/2016/04/web-developer-guide-color/
+
 https://www.smashingmagazine.com/2010/02/color-theory-for-designer-part-3-creating-your-own-color-palettes/
 
