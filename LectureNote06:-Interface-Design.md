@@ -71,6 +71,8 @@ The contrast between colors can influence the web-accessibility -- whether the v
 
 I will explain the terms you may want to get familiar with in terms of web-accessibility, principles, audit process (guideline check, tab-index, screen reader). Some tools you can check the color-contrast. 
 
+[![Accessibility Audits by Rob Dodson](http://img.youtube.com/vi/cOmehxAU_4s/0.jpg)](https://youtu.be/cOmehxAU_4s "Accessibility Audits")
+
 ### Activity: Accessibility audits in Development Tool
 1) pick one website (either your UT website or today's bad-design website)
 2) right click > inspect (developer tools will be open)
