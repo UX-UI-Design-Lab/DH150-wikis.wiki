@@ -82,9 +82,11 @@ I will explain the terms you may want to get familiar with in terms of web-acces
 ## Impression test
 When you have the first screen with GUI design - you may want to check with other people how the interface would be perceived by the impression test. 
 
+
 <figure class="video_container">
   <iframe src="https://www.youtube.com/watch?v=X0FG0" frameborder="0" allowfullscreen="true"> </iframe>
 </figure>
+
 
 https://www.nngroup.com/articles/first-impressions-human-automaticity/
 
