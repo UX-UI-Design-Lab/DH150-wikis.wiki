@@ -11,8 +11,8 @@ Assignment06: Low-fidelity Prototype (Cognitive walkthrough)
 
 Activity: To start with, I want you to pick one good and one bad web/app graphical interface design.
 (It may be different from the usability - this time, please focus on the visual design.)
-- Why do you think it is a good graphic user interface design?
-- Why do you think it is a bad graphic user interface design?
+- Why do you think it is a good graphical user interface design?
+- Why do you think it is a bad graphical user interface design?
 
 Oftentimes, it can be a matter of personal taste, like "I don't like color Pink" -- but beyond that personal taste or style, there are the some rules we can communicate with. Which kind of visual design principle can be used to improve the graphical user interface design? How can we make the information design easier to understand, friendlier, and more accessible to everyone?
 
