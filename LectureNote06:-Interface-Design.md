@@ -24,7 +24,7 @@ Here are some principles of Design, especially GUI relevant.
 * Good impression + Easy to remember (ex. picture-superiority effect)
 * Clear Figure-Background contrast (no figures in background)
 * Make it simple, use the law of grouping (gestalt theory) - by Similarity, Proximity, Closure, Good continuation, Law of Pragnanz, Uniform connectedness
-* Fitt's Law (place the relevant one as big and close)
+* Fitts' Law (place the relevant one as big and close, [video](https://youtu.be/M-9FbUJk6tI))
 * Legibility vs. Readability (Choose the font that can be recognizable and understandable)   
 
 My thoughts in good interface design is first intuitive design - if you can make the interface for the users to understand at the first site, that is the best. But if not, make the interface at least consistent, then it will be easy to learn and easy to remember.
