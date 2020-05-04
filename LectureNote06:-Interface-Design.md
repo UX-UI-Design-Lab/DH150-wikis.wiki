@@ -10,7 +10,7 @@ Assignment06: Low-fidelity Prototype (Cognitive walkthrough)
 ----
 
 Activity: To start with, I want you to pick one good and one bad web/app graphical interface design.
-(it may be different from the usability - this time, please focus on the visual design.
+(It may be different from the usability - this time, please focus on the visual design.)
 - Why do you think it is a good graphic user interface design?
 - Why do you think it is a bad graphic user interface design?
 
