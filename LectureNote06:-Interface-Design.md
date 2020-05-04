@@ -82,7 +82,7 @@ I will explain the terms you may want to get familiar with in terms of web-acces
 ## Impression test
 When you have the first screen with GUI design - you may want to check with other people how the interface would be perceived by the impression test. 
 
-[![User Research Methods & Usability Testing at Google](http://img.youtube.com/vi/X0FG0/0.jpg)](https://www.youtube.com/watch?v=X0FG0 "Impression Test")
+[![Impression Test](http://img.youtube.com/vi/X0FG0jCqLYQ/0.jpg)](https://www.youtube.com/watch?v=X0FG0jCqLYQ "Impression Test")
 
 https://www.nngroup.com/articles/first-impressions-human-automaticity/
 
