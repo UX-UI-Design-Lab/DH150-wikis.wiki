@@ -38,7 +38,7 @@ I *may* show you how you can convert the wireframe to interface design (maybe by
 5. Color variation
 
 ## Understanding Colors 
-On screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use colors is not possible. In this course, we will cover the colors only by contrast not by hue. 
+On the screen, colors are the foundational element. The contrast of two colors can create a line, a shape, and texture, and meaning. It is highly contextual and cultural, therefore providing the absolute guideline how to use colors is not possible. In this course, we will cover the colors only by contrast not by hue. 
 
 Basic color theory can be found here:
 Color has three attributes: hue + saturation + lightness. You will try to use the limited number of hues (less than three, desirably with only one hue). 
