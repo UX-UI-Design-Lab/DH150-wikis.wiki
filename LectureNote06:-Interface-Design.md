@@ -92,6 +92,7 @@ https://www.nngroup.com/articles/peak-end-rule/
 
 
 ### References
+
 #### Meaning of Color & Hue-saturation-lightness
 
 https://www.smashingmagazine.com/2010/01/color-theory-for-designers-part-1-the-meaning-of-color/
@@ -103,4 +104,22 @@ https://www.smashingmagazine.com/2010/02/color-theory-for-designers-part-2-under
 https://www.smashingmagazine.com/2016/04/web-developer-guide-color/
 
 https://www.smashingmagazine.com/2010/02/color-theory-for-designer-part-3-creating-your-own-color-palettes/
+
+#### Accessibility
+[W3C Workshop Template](https://www.w3.org/WAI/training/workshop-outlines-100820.html)
+
+[W3C Conformance Evaluation Methodology](https://www.w3.org/TR/WCAG-EM/)
+
+[W3C Report Template](https://www.w3.org/WAI/test-evaluate/report-template/)
+ 
+[W3C WCAG-EM Report Generator](https://www.w3.org/WAI/eval/report-tool/%23/)
+
+[WebAIM Wave Tool](https://wave.webaim.org)
+
+[https://www.microsoft.com/design/inclusive/](https://www.microsoft.com/design/inclusive/)
+
+https://www.w3.org/WAI/perspective-videos/
+
+https://a11yproject.com/checklist/
+
 
