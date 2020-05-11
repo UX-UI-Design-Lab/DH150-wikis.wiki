@@ -15,9 +15,7 @@
 
 > Prototypes thus redefine expectations with concrete prospects of future relations in the present that require construction, not re-construction to pre-existing norms or relations.
 
-[prototyping in design](https://limn.it/articles/prototypes-in-design-materializing-futures/)
-
-[Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
+[prototyping in design by Alex Wilkie](https://limn.it/articles/prototypes-in-design-materializing-futures/)
 
 > We view prototypes not only in their role in evaluation
 but also in their generative role in enabling designers to reflect on their design activities in exploring a design space.
@@ -28,6 +26,8 @@ https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/
 
 https://www.nngroup.com/videos/just-enough-prototypes/
 
+
+[Engineering view of prototying -- Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
 
 ## Prototyping Tool
 Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
