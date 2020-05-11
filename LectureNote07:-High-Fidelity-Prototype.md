@@ -9,9 +9,18 @@
 
 [The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
 
+> In brief, prototypes used in system evaluation allow for adjustments to be made to system specifications. Prototypes as complete system specification provide a full and formal description of what a future system will do. Exploratory prototypes are rapidly made and disposable mock-ups that aid the clarification of system requirements. Lastly, cooperative prototypes mediate the capacity of both users and designers to formulate system requirements. 
+
+> Floyd et al. (1984) describe the practice of prototyping as a ‘learning vehicle’ in which the specifications of a future system are determined in the present through progressive steps extrapolating the present into the future. Thus prototypes operate as heuristic artefacts that allow designers to explore socio-material alignments between future users and technology (‘paths’).
+
+> Prototypes thus redefine expectations with concrete prospects of future relations in the present that require construction, not re-construction to pre-existing norms or relations.
+
 [prototyping in design](https://limn.it/articles/prototypes-in-design-materializing-futures/)
 
 [Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
+
+> We view prototypes not only in their role in evaluation
+but also in their generative role in enabling designers to reflect on their design activities in exploring a design space.
 
 [The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
 
