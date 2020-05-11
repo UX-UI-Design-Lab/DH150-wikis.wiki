@@ -1,4 +1,4 @@
-# Week04 Agenda:
+# Agenda:
 1. Review the pilot UT: What did you learn?
 2. Look into the UT data 
 3. Demo: Google Sheet
