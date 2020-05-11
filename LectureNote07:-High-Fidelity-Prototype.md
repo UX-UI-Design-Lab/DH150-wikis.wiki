@@ -30,7 +30,7 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 [Engineering view of prototyping -- Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
 
 ## Prototyping Tool
-Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
+[Adobe XD](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
 
 We will have some student volunteers to show how to use the prototyping tools:
 
