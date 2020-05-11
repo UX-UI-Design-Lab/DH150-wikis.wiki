@@ -1,4 +1,4 @@
-# Week06 Agenda:
+# Agenda:
 1. (Qualitative) User research methods
 2. Contextual inquiry (interview & observation in context > consolidation > models)
 3. Activity: Affinity Wall (KJ Method) - (research finding briefing)
