@@ -57,7 +57,7 @@ The interactive prototype will have these screens:
 1) Intro page (ex. Welcome to the quiz show!, start button)
 2) question page (ex. What is YOUR_NAME's favorite movie? option01, option02, option03)
 3) correct answer page (ex. Congratulations! start_again button)
-4) incorrect answer page (ex. Unfortunately not - do you want try again? try_again button, try_later button)
+4) incorrect answer page (ex. Unfortunately not - do you want to try it again? try_again button, try_later button)
 
 ----
 ## Cognitive walk-through, how to:
