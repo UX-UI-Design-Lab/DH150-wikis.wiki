@@ -7,7 +7,7 @@
 ## Prototyping
 > prototyping is not simply understood as the development of “first forms” or “first strikes” as beta-versions of products as in industrial design, but as a more general mode of doing culture: a mode that is tentative, based on bricolage, user involvement and ongoing change and improvements of products and practices, as “open innovation”, rather than on an expert in a closed lab who turns out a finished product to be used by a unknowing user.
 
-[The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
+[Excerpt from: The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
 
 > In brief, prototypes used in system evaluation allow for adjustments to be made to system specifications. Prototypes as complete system specification provide a full and formal description of what a future system will do. Exploratory prototypes are rapidly made and disposable mock-ups that aid the clarification of system requirements. Lastly, cooperative prototypes mediate the capacity of both users and designers to formulate system requirements. 
 
@@ -15,19 +15,19 @@
 
 > Prototypes thus redefine expectations with concrete prospects of future relations in the present that require construction, not re-construction to pre-existing norms or relations.
 
-[prototyping in design by Alex Wilkie](https://limn.it/articles/prototypes-in-design-materializing-futures/)
+[Excerpt from: Prototype in design, materializing features by Alex Wilkie](https://limn.it/articles/prototypes-in-design-materializing-futures/)
 
 > We view prototypes not only in their role in evaluation
 but also in their generative role in enabling designers to reflect on their design activities in exploring a design space.
 
-[The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
+[Excerpt from: The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
 
 https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/
 
 https://www.nngroup.com/videos/just-enough-prototypes/
 
 
-[Engineering view of prototying -- Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
+[Engineering view of prototyping -- Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
 
 ## Prototyping Tool
 Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
