@@ -33,10 +33,15 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
 
 We will have some student volunteers to show how to use the prototyping tools:
-AdobeXD (3:10 - 3:30) Claire, Kalina
+
+AdobeXD (3:10 - 3:30) [Claire](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Kalina
+
 Invision Studio (3:30 - 3:45) Priscilla
+
 Sketch (3:45 - 4:00)  TBA
+
 Figma (4:00 - 4:20) Aneri, Nathaniel
+
 
 * How to start, create one screen (ex. artboard, contents, ...)
 * How to draw UI components (head, menu, text, button, and other UI components)
@@ -48,7 +53,8 @@ Figma (4:00 - 4:20) Aneri, Nathaniel
 
 ----
 ## Cognitive walk-through, how to:
-* Review the wireflows from the beginning to the end, following just ONE sequence, step by step.
+
+* Review the wireflows from the beginning to the end, following just ONE sequence step by step.
 * Closely inspect if there were any dead-end -- always make sure to return to the home or provide exit to the top. 
 * Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
