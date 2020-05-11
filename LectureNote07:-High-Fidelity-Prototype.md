@@ -30,17 +30,17 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 [Engineering view of prototyping -- Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
 
 ## Prototyping Tool
-[Adobe XD](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
+[Adobe XD](https://www.adobe.com/products/xd.html), [Sketch](https://www.sketch.com/), [Figma](https://www.figma.com/), [Invision Studio](https://www.invisionapp.com/studio)
 
-We will have some student volunteers to show how to use the prototyping tools:
+We will have some student volunteers to show how to use the prototyping tools (tentative schedule):
 
-AdobeXD (3:10 - 3:30) [Claire](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Kalina
+AdobeXD (3:10 - 3:40) [Claire](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Kalina
 
-Invision Studio (3:30 - 3:45) Priscilla
+Invision Studio (3:40 - 4:00) Priscilla
 
-Sketch (3:45 - 4:00)  TBA
+Figma (4:00 - 4:30) Aneri, Nathaniel
 
-Figma (4:00 - 4:20) Aneri, Nathaniel
+Sketch (4:30 - 4:45)  TBA
 
 
 * How to start, create one screen (ex. artboard, contents, ...)
@@ -50,6 +50,14 @@ Figma (4:00 - 4:20) Aneri, Nathaniel
 * How to save/publish and share (by url and/or the embed code)
 
 ! Don't forget the purpose of prototyping -- you want to show your ideas for the presentation or the user testing as a part of an iterative design process, NOT to develop the actual web/app/product. You can test your ideas with concrete scenarios and later you will filter out the ideas that don't work (in order to test another idea that would better work).
+
+Activity: Create a simple quiz about you 
+
+The interactive prototype will have these screens:
+1) Intro page (ex. Welcome to the quiz show!, start button)
+2) question page (ex. What is YOUR_NAME's favorite movie? option01, option02, option03)
+3) correct answer page (ex. Congratulations! start_again button)
+4) incorrect answer page (ex. Unfortunately not - do you want try again? try_again button, try_later button)
 
 ----
 ## Cognitive walk-through, how to:
