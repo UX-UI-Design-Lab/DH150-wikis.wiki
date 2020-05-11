@@ -2,11 +2,32 @@
 1. Prototyping
 2. Troubleshooting
 3. Cognitive Walkthrough
-4. (optional) Impression Test
-5. Assignment08: High-fidelity Prototype (+ Usability Testing)
+4. Assignment08: High-fidelity Prototype (+ Usability Testing)
 
 ## Prototyping
+> prototyping is not simply understood as the development of “first forms” or “first strikes” as beta-versions of products as in industrial design, but as a more general mode of doing culture: a mode that is tentative, based on bricolage, user involvement and ongoing change and improvements of products and practices, as “open innovation”, rather than on an expert in a closed lab who turns out a finished product to be used by a unknowing user.
+
+[The Long History of Prototypes by Michael Guggenheim](https://escholarship.org/uc/item/7v60990z)
+
+[prototyping in design](https://limn.it/articles/prototypes-in-design-materializing-futures/)
+
+[Design prototyping methods by Camburn et al., 2020](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/560B306A5E799AEE54D30E0D2C1B7063/S2053470117000105a.pdf/div-class-title-design-prototyping-methods-state-of-the-art-in-strategies-techniques-and-guidelines-div.pdf)
+
+[The Anatomy of Prototypes by Lim et al., 2008](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.499.9367&rep=rep1&type=pdf)
+
+https://www.nngroup.com/articles/ux-prototype-hi-lo-fidelity/
+
+https://www.nngroup.com/videos/just-enough-prototypes/
+
+
+## Prototyping Tool
 Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/document/d/1kKhGO03T2K3dtdqIlQcBQGabVLqFQR_UXNyezE3apRk/edit?usp=sharing)
+
+We will have some student volunteers to show how to use the prototyping tools:
+AdobeXD (3:10 - 3:30) Claire, Kalina
+Invision Studio (3:30 - 3:45) Priscilla
+Sketch (3:45 - 4:00)  TBA
+Figma (4:00 - 4:20) Aneri, Nathaniel
 
 * How to start, create one screen (ex. artboard, contents, ...)
 * How to draw UI components (head, menu, text, button, and other UI components)
@@ -17,8 +38,8 @@ Adobe XD, Sketch, FramerX, Figma, [Invision Studio](https://docs.google.com/docu
 ! Don't forget the purpose of prototyping -- you want to show your ideas for the presentation or the user testing as a part of an iterative design process, NOT to develop the actual web/app/product. You can test your ideas with concrete scenarios and later you will filter out the ideas that don't work (in order to test another idea that would better work).
 
 ----
-## Cognitive walk-through
-* Review the wireflow from the beginning to the end, following just ONE sequence, step by step.
+## Cognitive walk-through, how to:
+* Review the wireflows from the beginning to the end, following just ONE sequence, step by step.
 * Closely inspect if there were any dead-end -- always make sure to return to the home or provide exit to the top. 
 * Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
