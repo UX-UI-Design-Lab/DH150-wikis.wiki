@@ -60,6 +60,10 @@ The interactive prototype will have these screens:
 4) incorrect answer page (ex. Unfortunately not - do you want to try it again? try_again button, try_later button)
 
 ----
+## Troubleshooting
+
+
+----
 ## Cognitive walk-through, how to:
 
 * Review the wireflows from the beginning to the end, following just ONE sequence step by step.
@@ -67,3 +71,12 @@ The interactive prototype will have these screens:
 * Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
 * From the top view, check if there were any pattern that can be optimized for the consistency of the interaction
+
+----
+## High-fidelity Prototype
+
+[rubrics here](https://docs.google.com/document/d/1LltO1JjHY3sNvBx4Td5mKKoV5-ZhzHtby1V2-4lPnSo/edit?usp=sharing)
+
+1) Part1: Screen Designs + impression test + color-contrast check
+2) Part2: Add Interaction
+3) Part3: (extra credit) Usability testing
