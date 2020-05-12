@@ -62,6 +62,7 @@ The interactive prototype will have these screens:
 ----
 ## Troubleshooting
 
+Let's have some time to check everyone can finish the interactive quiz show activity.
 
 ----
 ## Cognitive walk-through, how to:
