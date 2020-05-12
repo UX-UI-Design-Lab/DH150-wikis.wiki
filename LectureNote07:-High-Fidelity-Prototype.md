@@ -34,7 +34,7 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 
 We will have some student volunteers to show how to use the prototyping tools (tentative schedule):
 
-AdobeXD (3:10 - 3:40) [Claire](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), Kalina
+AdobeXD (3:10 - 3:40) [Claire](https://drive.google.com/file/d/1cKw0GBZ_rSyX1KLyLqp054XFralM1ZyE/view), ~~Kalina~~
 
 Invision Studio (3:40 - 4:00) Priscilla
 
