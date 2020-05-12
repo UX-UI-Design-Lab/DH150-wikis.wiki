@@ -66,11 +66,19 @@ The interactive prototype will have these screens:
 ----
 ## Cognitive walk-through, how to:
 
+* Suppose that you are a user and you want to do the task. 
 * Review the wireflows from the beginning to the end, following just ONE sequence step by step.
+** Will the user try and achieve the right outcome?
+** Will the user notice that the correct action is available to them?
+** Will the user associate the correct action with the outcome they expect to achieve?
+** If the correct action is performed; will the user see that progress is being made towards their intended outcome?
 * Closely inspect if there were any dead-end -- always make sure to return to the home or provide exit to the top. 
 * Repeat the review till all the possible paths are examined -- double check whether all the features and options are clearly demonstrated in the flow (ex. Where is the next screen to show when the cancel button is pressed?)
 * From the top view, check if there were any missing features/options
 * From the top view, check if there were any pattern that can be optimized for the consistency of the interaction
+
+
+https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive-walkthrough
 
 ----
 ## High-fidelity Prototype
