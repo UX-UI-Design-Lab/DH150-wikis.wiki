@@ -26,8 +26,8 @@ Here are a checklist you may want to review your work with:
 5) simplicity: Is your background without any understandable figures (by shape or colors)?
 6) standard/affordance : Did you use the standardized graphical UI components? (ex. does your button look like a button, clickable? does your input box clearly stand out where to put the text?)
 7) consistency : Do your screens have consistent graphic styles (ex. typefaces, widgets, spaces between the elements, text-alignments, or location of the icons) -- you need to plot all the screens and to check if there is any screen that looks different without specific reasons. 
+8) Then, the overall harmonious composition can be tested with others. 
 
-After those checking, the overall harmonious composition can be tested with others. 
 ----
 
 #### Interactivity
@@ -36,18 +36,31 @@ After those checking, the overall harmonious composition can be tested with othe
 3) completeness: Are all the exits/cancel and back_flows clearly documented?
 4) consistency: Do the overall interactions follow a (internal) rule? Is there any interaction that against the other situation?  
 
+----
+
 ### Activity: impression test/ cognitive walkthrough
 
 #### Option01: participate in the live zoom meeting (wed. 3:30 - 4:30)
 
 1) Form a group of four (The instructor may assign you a group, randomly or manually)
-2) Each person will have 15min - 
+2) Each person will have 15min to get some feedback from other students in a group
+3) TBA: the worksheets and how to share the work
 
 
 #### Option02: remote participation (by Friday midnight, 48+ hours after the classtime)
 
+1) pick three student work to review
+2) follow the worksheet and leave a comments
+
+-- via CCLE peer review or Google form/quiz -- will post the clear instruction by Tuesday 2pm.
+
+----
 
 ### Plan for the UT // heuristic evaluation
+
+If you plan to conduct UT and needs participant, recruit some classmates and arrange time.
+If you needed heuristic evaluation, get a help form some classmate (experts) -- and contribute to reviewing their work in return.
+-- will make a group discussion (or similar) on CCLE
 
 ### (maybe) advanced topics: A/B testing and Google Analytics
 
