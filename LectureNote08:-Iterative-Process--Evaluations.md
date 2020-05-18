@@ -3,9 +3,9 @@
 ## Agenda
 1. Trouble-shooting in prototyping (Q&A)
 2. Self-checklist
-2. (Group) Review: impression test/ heuristic evaluation/ cognitive walkthrough
-3. Plan for the UT 
-4. (maybe) advanced topics: A/B testing and Google Analytics
+3. (Group) Review: impression test/ cognitive walkthrough
+4. Plan for the UT // heuristic evaluation
+5. (maybe) advanced topics: A/B testing and Google Analytics
 
 An iterative design (process) is a very important step in your ux design -- not only because of its effect on cost-saving but also because your own development as a designer how to design with/for the users (that you may not know or meet). In this week, you will continue prototyping with the tool you chose - but also I want you to make some time for the evaluation and revision of your design. 
 
@@ -16,8 +16,9 @@ User-testing is a bit different from usability testing -- First, when you do the
 ### Self-assessment checklist (at home)
 
 Here are a checklist you may want to review your work with:
+---
 
-GUI
+#### GUI
 1) accessibility: Is the size of the text large enough?
 2) accessibility: Is the text color contrasted enough from the background_color?
 3) simplicity: Is the typeface easy to read?
@@ -27,10 +28,27 @@ GUI
 7) consistency : Do your screens have consistent graphic styles (ex. typefaces, widgets, spaces between the elements, text-alignments, or location of the icons) -- you need to plot all the screens and to check if there is any screen that looks different without specific reasons. 
 
 After those checking, the overall harmonious composition can be tested with others. 
+----
 
-Interactivity
+#### Interactivity
 1) completeness: Does the flow show clear development from the first screen to the last screen, as all necessary screens/steps are connected? 
 2) completeness: Does the flow end with the clear feedback that the task is completed (the goal is achieved)?
 3) completeness: Are all the exits/cancel and back_flows clearly documented?
 4) consistency: Do the overall interactions follow a (internal) rule? Is there any interaction that against the other situation?  
 
+### Activity: impression test/ cognitive walkthrough
+
+#### Option01: participate in the live zoom meeting (wed. 3:30 - 4:30)
+
+1) Form a group of four (The instructor may assign you a group, randomly or manually)
+2) Each person will have 15min - 
+
+
+#### Option02: remote participation (by Friday midnight, 48+ hours after the classtime)
+
+
+### Plan for the UT // heuristic evaluation
+
+### (maybe) advanced topics: A/B testing and Google Analytics
+
+I may cover (or invite guests to introduce you) some quantitative methods to analyze ux, such as A/B testing and/or Google Analytics. 
