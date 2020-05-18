@@ -41,6 +41,8 @@ Here are a checklist you may want to review your work with:
 
 ### Activity: impression test/ cognitive walkthrough
 
+* Make sure to submit your initial version of the prototype. It is not for grade but you need to show you have started the high-fidelity prototyping, at least the design of the first page (and other screens) by this week8.
+
 #### Option01: participate in the live zoom meeting (wed. 3:30 - 4:30)
 
 1) Form a group of four (The instructor may assign you a group, randomly or manually)
@@ -50,7 +52,7 @@ Here are a checklist you may want to review your work with:
 
 #### Option02: remote participation (by Friday midnight, 48+ hours after the classtime)
 
-1) pick three student work to review
+1) pick three other student works to review
 2) follow the worksheet and leave a comments
 
 -- via CCLE peer review or Google form/quiz -- will post the clear instruction by Tuesday 2pm.
