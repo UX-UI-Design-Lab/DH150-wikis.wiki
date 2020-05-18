@@ -53,7 +53,7 @@ Here are a checklist you may want to review your work with:
 #### Option02: remote participation (by Friday midnight, 48+ hours after the classtime)
 
 1) pick three other student works to review
-2) follow the worksheet and leave a comments
+2) follow the worksheet and leave some comments
 
 -- via CCLE peer review or Google form/quiz -- will post the clear instruction by Tuesday 2pm.
 
