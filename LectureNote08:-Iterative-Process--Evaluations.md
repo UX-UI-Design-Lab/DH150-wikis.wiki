@@ -68,12 +68,12 @@ If you needed heuristic evaluation, get a help form some classmate (experts) -- 
 I may cover (or invite guests for) some quantitative methods to analyze ux, such as A/B testing and/or Google Analytics. 
 
 
-### references
+### Further readings/references
 
-[iterative design, NNgroup](https://www.nngroup.com/articles/parallel-and-iterative-design/)
+[Iterative design, NNgroup](https://www.nngroup.com/articles/parallel-and-iterative-design/)
 
-[user testing vs. usability testing](https://medium.theuxblog.com/user-testing-v-s-usability-testing-c3a9edd04612)
+[User testing vs. usability testing](https://medium.theuxblog.com/user-testing-v-s-usability-testing-c3a9edd04612)
 
-[user testing](https://www.smashingmagazine.com/2018/03/guide-user-testing/)
+[User testing](https://www.smashingmagazine.com/2018/03/guide-user-testing/)
 
 
