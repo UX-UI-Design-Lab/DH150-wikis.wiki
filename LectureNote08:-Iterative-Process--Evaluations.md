@@ -65,4 +65,4 @@ If you needed heuristic evaluation, get a help form some classmate (experts) -- 
 
 ### (maybe) advanced topics: A/B testing and Google Analytics
 
-I may cover (or invite guests to introduce you) some quantitative methods to analyze ux, such as A/B testing and/or Google Analytics. 
+I may cover (or invite guests for) some quantitative methods to analyze ux, such as A/B testing and/or Google Analytics. 
