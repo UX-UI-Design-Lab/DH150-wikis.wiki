@@ -61,8 +61,8 @@ Here are a checklist you may want to review your work with:
 
 ### Plan for the UT // heuristic evaluation
 
-If you plan to conduct UT and needs participant, recruit some classmates and arrange time.
-If you needed heuristic evaluation, get a help form some classmate (experts) -- and contribute to reviewing their work in return.
+1) If you plan to conduct UT and needs some participant, recruit some classmates and arrange time for testing.
+2) If you want to conduct heuristic evaluation of your work, again get some help from your classmate -- and contribute to reviewing their work in return.
 -- will make a group discussion (or similar) on CCLE
 
 ### (maybe) advanced topics: A/B testing and Google Analytics
