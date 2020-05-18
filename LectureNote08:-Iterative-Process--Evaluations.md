@@ -16,6 +16,7 @@ User-testing is a bit different from usability testing -- First, when you do the
 ### Self-assessment checklist (at home)
 
 Here are a checklist you may want to review your work with:
+
 ---
 
 #### GUI
