@@ -4,10 +4,8 @@
 3. How to use Bootstrap for Web documentation
 
 ----
-## How do people get a ux job?
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JbhTj4_aylY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+## How do people get a UX job?
+[![A Google UX researcher talks about her path from grad school to becoming a user experience researcher.](http://img.youtube.com/vi/JbhTj4_aylY/0.jpg)](https://www.youtube.com/watch?v=JbhTj4_aylY "User Experience Research at Google")
 
 ## UX Design Portfolio
 You need to show your experience and skills in ux design process. Thought process is more important than an astonishing graphics.
