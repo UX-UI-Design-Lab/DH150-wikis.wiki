@@ -57,11 +57,8 @@ You are asked to present a documentation of your design process throughout this 
 [UX portfolio what to include for Interaction designers, by IxD](https://www.interaction-design.org/literature/article/what-is-a-ux-portfolio-and-what-should-it-contain)
 
 #### Final Project
-Student work examples (from 2019S)
+Student work examples 
 
-Sam Chandra
-
-* https://samanthachandra1.wixsite.com/campusclub
 
 Priscilla To
 
@@ -71,15 +68,17 @@ Wenrui Zhang
 
 * http://users.design.ucla.edu/~wrzhang/DH150_final/
 
-Qirui Wu
-
-* https://wuqirui2016.github.io/dh150/
-
 HSIN-YAO LUNG
 
 * https://renee210239.wixsite.com/artroute
 
+Serene Supakkul 
 
+* http://supakkuldesigns.com/triet.html
+
+Josh Mimura
+
+* https://joshmimura.github.io/DH-150-Assignments/final/
 
 
 
