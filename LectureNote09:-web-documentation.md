@@ -39,8 +39,7 @@ You are asked to present a documentation of your design process throughout this 
 
 ### References
 [Google UX designer interview](https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going)
-
-[Google job interview questions](https://careers.google.com/how-we-hire/interview/#interviews-for-all-roles)
+[ | Google job interview questions](https://careers.google.com/how-we-hire/interview/#interviews-for-all-roles)
 
 [Google interview process in detail, pod cast](http://googledesignmethod.libsyn.com/website/the-google-ux-hiring-process)
 
@@ -51,11 +50,10 @@ You are asked to present a documentation of your design process throughout this 
 [Best Practice Portfolio](https://uxplanet.org/ux-design-portfolios-best-practices-8676e6a72ab)
 
 [Discussion, Advise for students, from Core77](https://www.core77.com/posts/27632/discussion-board-digest-if-i-knew-then-what-i-know-now-hard-earned-advice-for-students-27632)
-[Resume tips, from Core77](https://www.core77.com/posts/27592/Discussion-Board-Digest-Selling-Your-Soul-In-the-Good-Way-Quick-Resume-Tips-for-Designers)
+[ | Resume tips, from Core77](https://www.core77.com/posts/27592/Discussion-Board-Digest-Selling-Your-Soul-In-the-Good-Way-Quick-Resume-Tips-for-Designers)
 
 [tips for a successful online portfolio, by smashing magazine](https://www.smashingmagazine.com/2008/03/creating-a-successful-online-portfolio/)
-
-[tips for a successful online portfolio, by design sojourn](http://designsojourn.com/10-essential-tips-for-creating-that-killer-portfolio/)
+[ | tips for a successful online portfolio, by design sojourn](http://designsojourn.com/10-essential-tips-for-creating-that-killer-portfolio/)
 
 [presentation of the portfolio, AIGA](https://www.aiga.org/portfolio-presenting/)
 
