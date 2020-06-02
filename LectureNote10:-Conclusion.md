@@ -7,7 +7,7 @@
 ---
 I will review what we learned throughout this quarter, again with the diagram. I covered many methods/tools/techniques from the practices and the understanding from my interdisciplinary journey. So now you should feel familiar about those terms used in the field of User Experience.
 
-Then, we will discuss the ux design - why this course is not often offered in undergraduate, but why we can experiment in Digital humanities -- and most importantly, what is Human, what is user experience anyway. Brief discussion about what we can do as a next step.
+Then, we will discuss the ux design - why this kind of courses is not often offered in undergraduate, but why we can experiment with in Digital humanities -- and most importantly, what is Human, what is user experience anyway. Brief discussion about what we can do as a next step.
 
 This week's activity is just sharing a light-mind just-for-fun your summer plan. What do you plan to do? Something positive so we can be happy for you. If you have any request/question to me or classmates, feel free to share it. 
 
