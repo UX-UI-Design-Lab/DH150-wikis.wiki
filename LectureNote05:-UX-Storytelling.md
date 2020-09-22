@@ -131,7 +131,6 @@ https://www.interaction-design.org/literature/article/rapid-prototyping-faking-i
 
 ## Activity: Whiteboard Challenge
 
-
---
+---
 
 Core reference: Field Guide to Human Centered Design by IDEO.org, p.75-121
