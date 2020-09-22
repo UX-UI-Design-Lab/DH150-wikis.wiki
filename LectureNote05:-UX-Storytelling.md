@@ -124,7 +124,7 @@ You may find some examples  from the internet of low-fidelity prototype with box
 
 https://www.nngroup.com/articles/wireflows/
 
-By wireframing and wireflow design, you start prototyping. The prototyping is helpful for the designers to filter out the ideas -- but with the low-fidelity prototype, your main goal of prototyping is to test, evaluate, and get a feedback from the users. It can go several round of reviews and revision until you find the optimized and naturalistic interaction flow. You can talk with your target users, or ask your co-workers (other designers, developers, … marketing strategists), or work with usability exports. 
+By wireframing and wireflow design, you start prototyping. The prototyping is helpful for the designers to filter out the ideas -- but with the low-fidelity prototype, your main goal of prototyping is to test, evaluate, and get a feedback from the users. It can go several round of reviews and revision until you find the optimized and naturalistic interaction flow. You can talk with your target users, or ask your co-workers (other designers, developers, … marketing strategists), or work with usability experts. 
 
 https://www.interaction-design.org/literature/article/rapid-prototyping-faking-it-until-you-make-it-in-a-ux-driven-world
 
