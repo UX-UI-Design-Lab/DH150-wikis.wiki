@@ -90,7 +90,7 @@ https://www.usability.gov/get-involved/blog/2005/10/judging-the-severity-of-usab
 # Discussion for next week
 - Topic: human research
 - Reading01: [Of the origin of the our ideas by in A TREATISE OF HUMAN NATURE, by D. Hume](https://www.gutenberg.org/files/4705/4705-h/4705-h.htm#link2H_4_0006) 
-- Reading02: [Husserl, intersubjectivity, and anthropology, by Alessandro Duranti](https://www.academia.edu/download/48367988/Husserl_Intersubjectivity_and_Anthropolo20160827-31092-1as3961.pdf)
+- Reading02: [Husserl, intersubjectivity, and anthropology, by Alessandro Duranti]
 - Question to start: How can we know about human or "user"?
 
 
