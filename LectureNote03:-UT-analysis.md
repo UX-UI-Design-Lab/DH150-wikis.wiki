@@ -6,7 +6,9 @@
 5. Demo: Video Analysis
 6. UT report, Story with data, recommendations
 7. References
+
 ***
+
 ## 1. What die you learn from your pilot UT?
 I want you to share your experience with UT - what went well and what didn't. It would be a good time if you had any question while you prepared and moderated the UT sessions.
 
@@ -28,6 +30,7 @@ I will show you how I (and UT experts) analyze the video manually by the example
 We will review the UT report structure (CIF) and check what we need to highlight from the findings.
 
 ## 7. References
+
 ### General 
 
 A practical Guide to Usability Testing, by Dumas & Redish, Ch. 2-5.
@@ -39,16 +42,23 @@ Handbook of Usability testing (D. Chisnell & J. Rubin)
 ### report templates
 
 https://www.nist.gov/itl/iad/industry-usability-reporting
+
 http://www.usability.gov/how-to-and-tools/resources/templates.html
+
 http://booksite.elsevier.com/barnum/testingessentials/reports.php
+
 http://webstandards.hhs.gov/guidelines/
 
 ### UX + Usability guidelines
+
 [HHS Usability Guideline pdf](https://www.usability.gov/sites/default/files/documents/guidelines_book.pdf)
+
 [Gov. Policies and Standards](https://www.hhs.gov/web/policies-and-standards/index.html)
 
 ### about System Usability Scale (SUS)
+
 https://www.usability.gov/how-to-and-tools/methods/system-usability-scale.html
+
 https://uiuxtrend.com/measuring-system-usability-scale-sus/#interpretation
 
 
