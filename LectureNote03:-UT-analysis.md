@@ -9,7 +9,7 @@
 
 ***
 
-## 1. What die you learn from your pilot UT?
+## 1. What did you learn from your pilot UT?
 I want you to share your experience with UT - what went well and what didn't. It would be a good time if you had any question while you prepared and moderated the UT sessions.
 
 ## 2. Look into UT data
