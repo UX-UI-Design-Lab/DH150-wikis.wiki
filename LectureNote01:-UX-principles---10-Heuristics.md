@@ -11,7 +11,7 @@ Well, I suspect that you are interested in UX design as a career - so I will hel
 
 - about ux: Psychology of everyday things (have you ever felt frustrated by any product, what/when/why?) 
 - about the course: learning objectives and grading rubrics, and assignment/project
-- about yourself + classmates -- please complete the survey, [here](https://forms.gle/97rDHQ8kqK1aygEo8)
+- about yourself + classmates -- please complete the survey, [here: welcome DH150/250](https://forms.gle/9ggAU6Xz9X2jXosc9)
 - about the instructor
 
 ----
@@ -78,13 +78,20 @@ https://medium.com/@courtneyjordan/every-expert-has-a-severity-scale-which-is-mo
 * (Advanced topic: rater’s inter-relibability issue on severity ratings) 
 https://www.usability.gov/get-involved/blog/2005/10/judging-the-severity-of-usability-issues.html
 
-
 ---
 
 # What we learned today:
 - What is UX? What is the expectation for UX designers?
 - How to evaluate UX with heuristics
 - How to publish a simple web document via GitHub
+
+---
+
+# Discussion for next week
+- Topic: human research
+- Reading01: [Of the origin of the our ideas by in A TREATISE OF HUMAN NATURE, by D. Hume](https://www.gutenberg.org/files/4705/4705-h/4705-h.htm#link2H_4_0006) 
+- Reading02: [Husserl, intersubjectivity, and anthropology, by Alessandro Duranti](https://www.academia.edu/download/48367988/Husserl_Intersubjectivity_and_Anthropolo20160827-31092-1as3961.pdf)
+- Question to start: How can we know about human or "user"?
 
 
 
