@@ -19,7 +19,9 @@ To understand the difference between Usability test and the other user/consumer 
 ## 2. Demo: Moderating UT, Screen_capture video
 
 I will show you what is like to moderating UT:
-How you will use the test materials and the screen_capture program to record a video (for the class demo, I will use Silverback2.0), then demonstrate how you handle the video file. It may takes some time for processing so may need to be patient. 
+How you will use the test materials and the screen_capture program to record a video (for the class demo, I will use Silverback2.0), then demonstrate how you handle the video file. It may take some time for processing (thanks for your patience in advance). 
+
+I will add some demonstration of remote testing, by using zoom or google-meet. (may include how to share the script, how to record the session, and how to use auto-transcript)
 
 ## 3. Activity: Participating/Moderating UT
 
@@ -31,7 +33,7 @@ I will review the test materials needed [this file](https://drive.google.com/fil
 
 ## 5. Assignment02
 
-The assignment for this week is to prepare UT material and conduct UT with one participant (= a pilot) with the web/app you chose for assignment01. The details of rubrics can be found [here](https://docs.google.com/document/d/1eRsb4nMkKsG5oFfpSeJSskZLRldLUzOKnT1sWeyzrg4/edit?usp=sharing)
+The assignment for this week is to prepare UT material and conduct UT with one participant (= a pilot) with one of the web/apps you chose for assignment01. The details of rubrics can be found [here](https://docs.google.com/document/d/1eRsb4nMkKsG5oFfpSeJSskZLRldLUzOKnT1sWeyzrg4/edit?usp=sharing)
 
 ## 6. Reference
 Effective vs. Efficient https://www.insightsquared.com/blog/effectiveness-vs-efficiency-whats-the-difference/
