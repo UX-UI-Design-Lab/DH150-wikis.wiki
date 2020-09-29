@@ -1,6 +1,6 @@
 1. Review what we have learned
 2. Next step 
-3. Activity: Summer plan & any request?
+3. Activity: plan & any request?
 4. References
 5. Thank you!
 
@@ -9,7 +9,7 @@ I will review what we learned throughout this quarter, again with the diagram. I
 
 Then, we will discuss the ux design - why this kind of courses is not often offered in undergraduate, but why we can experiment with in Digital humanities -- and most importantly, what is Human, what is user experience anyway. Brief discussion about what we can do as a next step.
 
-This week's activity is just sharing a light-mind just-for-fun your summer plan. What do you plan to do? Something positive so we can be happy for you. If you have any request/question to me or classmates, feel free to share it. 
+This week's activity is just sharing a light-mind just-for-fun your end-of-year plan. What do you plan to do? Something positive so we can be happy for you. If you have any request/question to me or classmates, feel free to share it. 
 
 I will organize some references of HCI, readings/events/labs you might feel interesting. Feel free to add up the list.
 
