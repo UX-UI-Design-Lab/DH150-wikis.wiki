@@ -12,7 +12,7 @@ We will review how user research methods of observation, interview, and particip
 
 I will explain the card-sorting and brief logic behind of the analysis (distance matrix and cluster analysis). You will help me by participating the online card-sorting (so the demonstration might not very smooth depending on the situation). 
 
-Contextual inquiry is a kind of field research with structured inquiries. But unlike other methods that would ask users to answer what they "think", users are asked to show by doing in think-aloud protocol. It is less biased and more immediate to capture user data for experience design. For your assignment, I ask you to plan contextual inquiry for your project, to prepare the script, to visit the site, to interact/observe the user(s) and to collect data. You will transcript the interview for your future analysis. But, it is not the scope of the assignment to analyze the data by the models. You may try it for your project development.
+Contextual inquiry is a kind of field research with structured inquiries. But unlike other methods that would ask users to answer what they "think", users are asked to show by doing in think-aloud protocol. It is less biased and more immediate to capture user data for experience design. For your assignment, I ask you to plan contextual inquiry for your project, to prepare the script, to visit the site, to interact/observe the user(s) and to collect data. You will transcript the interview for analysis. 
 
 ## References:
 ### UX methods in general
