@@ -19,9 +19,9 @@ To understand the difference between Usability test and the other user/consumer 
 ## 2. Demo: Moderating UT, Screen_capture video
 
 I will show you what is like to moderating UT:
-How you will use the test materials and the screen_capture program to record a video (for the class demo, I will use Silverback2.0), then demonstrate how you handle the video file. It may take some time for processing (thanks for your patience in advance). 
+How you will use the test materials and the screen_capture program to record a video, then demonstrate how you handle the video file. It may take some time for processing (thanks for your patience in advance). 
 
-I will add some demonstration of remote testing, by using zoom or google-meet. (may include how to share the script, how to record the session, and how to use auto-transcript)
+I may add a demonstration of remote testing, by using zoom or google-meet. (may include how to share the script, how to record the session, and how to use auto-transcript)
 
 ## 3. Activity: Participating/Moderating UT
 
@@ -29,7 +29,7 @@ We will actually conduct UT sections. You will be paired up with your partner an
  
 ## 4. Demo: Preparing UT Materials 
 
-I will review the test materials needed [this file](https://drive.google.com/file/d/1buAXmGzjbjTxdw-QMsWWK78lNQbxY2lw/view?usp=sharing). Then, I will show how you can use google form to make it. I may skip some steps during the demonstration but you can find the details in the [worksheet-ut-googleform](https://drive.google.com/open?id=1Miv0WhFphxTKbWQHb24qqDp2ykYH4Za6).
+I will review the test materials needed [this file](https://drive.google.com/file/d/1buAXmGzjbjTxdw-QMsWWK78lNQbxY2lw/view?usp=sharing). Then, depending on time and request, I may show how you can use google form to make it. I may skip some steps during the demonstration but you can find the details in the [worksheet-ut-googleform](https://drive.google.com/open?id=1Miv0WhFphxTKbWQHb24qqDp2ykYH4Za6).
 
 ## 5. Assignment02
 
