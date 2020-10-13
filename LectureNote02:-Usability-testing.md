@@ -18,8 +18,8 @@ To understand the difference between Usability test and the other user/consumer 
 
 ## 2. Demo: Moderating UT, Screen_capture video
 
-I will show you what is like to moderating UT:
-How you will use the test materials and the screen_capture program to record a video, then demonstrate how you handle the video file. It may take some time for processing (thanks for your patience in advance). 
+I will show you how to moderate UT:
+That includes how to use the test materials and the screen_capture program to record a video, then I plan to demonstrate how you handle the video file. It may take some time for processing (thanks for your patience in advance). 
 
 I may add a demonstration of remote testing, by using zoom or google-meet. (may include how to share the script, how to record the session, and how to use auto-transcript)
 
@@ -59,7 +59,7 @@ Effective vs. Efficient https://www.insightsquared.com/blog/effectiveness-vs-eff
 * http://www.nedarc.org/media/pdf/survey_survey_design.pdf
 
 #### About measuring user satisfaction:
-* SUS (System Usability Scale) © Digital Equipment Cooperation http://www.martintall.com/docs/ibmform.pdf
+* SUS (System Usability Scale) © Digital Equipment Cooperation https://www.usability.gov/how-to-and-tools/methods/system-usability-scale.html
 * CUSQ (Computer Usability Satisfaction Questionnaire) © IBM http://www.martintall.com/docs/ibmform.pdf
 * Product Reaction Cards © Microsoft https://elearn.uni-sofia.bg/pluginfile.php/55103/mod_resource/content/0/Resources/Systems_Evaluation/DesirabilityToolkit.doc | https://www.nngroup.com/articles/microsoft-desirability-toolkit/
 
