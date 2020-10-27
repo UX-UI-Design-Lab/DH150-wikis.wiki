@@ -29,6 +29,7 @@ http://www.interactiondesign.se/wiki/_media/courses:blomberg_ethnography_design1
 
 ### User Interview
 [General guide by NNgroup](https://www.nngroup.com/articles/user-interviews/)
+
 [Why some interview doesn't help by NNgroup](https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/)
 
 ### Card Sorting
@@ -52,8 +53,4 @@ https://uxpajournal.org/analyzing-card-sorting-data-using-graph-visualization/
 [Affinity Wall/Diagram, or KJ Method](https://youtu.be/C4nYxZxteJY)
 
 
-
-
-
-### 
 
