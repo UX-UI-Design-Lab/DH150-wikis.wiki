@@ -34,6 +34,8 @@ You are asked to present a documentation of your design process throughout this 
 ## Github Markdown
 [demonstration script: How to use Markdown .md](https://docs.google.com/document/d/1btlTJ4O3vTVC_oZBR0vBykiYGT0_3Jxn26BaGNcndQ0/edit?usp=sharing)
 
+[markdown reference](https://about.gitlab.com/handbook/markdown-guide/#)
+
 ## Bootstrap
 [demonstration script: How to use Bootstrap](https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing)
 
