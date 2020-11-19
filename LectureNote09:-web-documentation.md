@@ -39,7 +39,11 @@ You are asked to present a documentation of your design process throughout this 
 ## Bootstrap
 [demonstration script: How to use Bootstrap](https://docs.google.com/document/d/1gOFZV8JOQnKX2zbcLSC6DpfH7Bz9Ct0Xz8NDuaA3X6Y/edit?usp=sharing)
 
-### References
+[Primer CSS](https://primer.style/css/getting-started) - it is not markdown but CSS framework by github design system team, very close to bootstrap
+
+---
+
+## References
 [Google UX designer interview](https://www.khanacademy.org/college-careers-more/career-content/conduct-research/user-experience-researcher/v/aidan-user-experience-researcher-how-i-got-my-job-and-where-im-going)
 [ | Google job interview questions](https://careers.google.com/how-we-hire/interview/#interviews-for-all-roles)
 [ | Google interview process in detail, pod cast](http://googledesignmethod.libsyn.com/website/the-google-ux-hiring-process)
@@ -58,8 +62,9 @@ You are asked to present a documentation of your design process throughout this 
 
 [UX portfolio what to include for Interaction designers, by IxD](https://www.interaction-design.org/literature/article/what-is-a-ux-portfolio-and-what-should-it-contain)
 
-#### Final Project
-Student work examples 
+--
+
+#### Student Work Examples 
 
 Yinyin Wen
 
