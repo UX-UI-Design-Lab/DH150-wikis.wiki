@@ -8,7 +8,7 @@
 [![A Google UX researcher talks about her path from grad school to becoming a user experience researcher.](http://img.youtube.com/vi/JbhTj4_aylY/0.jpg)](https://www.youtube.com/watch?v=JbhTj4_aylY "User Experience Research at Google")
 
 ## UX Design Portfolio
-You need to show your experience and skills in ux design process. Thought process is more important than an astonishing graphics.
+You need to show your experience and skills in ux design process. Thought process is more important than astonishing graphics.
 
 ## Final Project
 You are asked to present a documentation of your design process throughout this semester:
