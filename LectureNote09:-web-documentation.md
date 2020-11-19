@@ -59,26 +59,16 @@ You are asked to present a documentation of your design process throughout this 
 #### Final Project
 Student work examples 
 
+Yinyin Wen
 
-Priscilla To
-
-* https://bcpriscillato.wixsite.com/chefme
-
-Wenrui Zhang
-
-* http://users.design.ucla.edu/~wrzhang/DH150_final/
-
-HSIN-YAO LUNG
-
-* https://renee210239.wixsite.com/artroute
-
-Serene Supakkul 
-
-* http://supakkuldesigns.com/triet.html
+* https://yinyinwen.github.io/DH150-chuyin/
 
 Josh Mimura
 
 * https://joshmimura.github.io/DH-150-Assignments/final/
 
+Yoshino Goto
+
+* https://yoshinogoto.github.io/DH150-YoshinoGoto/Assignment08/index.html
 
 
