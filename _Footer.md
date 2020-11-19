@@ -1,1 +1,1 @@
-Sookie Cho (c) 2019 | contact: sookie at g dot ucla dot edu
+Sookie Cho (c) 2018-2020 | contact: sookie at g dot ucla dot edu
