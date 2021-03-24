@@ -11,7 +11,7 @@ Well, I suspect that you are interested in UX design as a career - so I will hel
 
 - about ux: Psychology of everyday things (have you ever felt frustrated by any product, what/when/why?) 
 - about the course: learning objectives and grading rubrics, and assignment/project
-- about yourself + classmates -- please complete the survey, [here: welcome DH150/250](https://forms.gle/9ggAU6Xz9X2jXosc9)
+- about yourself + classmates -- please complete [welcome survey](https://forms.gle/9ggAU6Xz9X2jXosc9)
 - about the instructor
 
 ----
@@ -62,20 +62,20 @@ Heuristic Evaluation [rubrics](https://drive.google.com/open?id=1oxr_PpL0Jm50jVE
 https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
 * 10 tips on how to conduct heuristic evaluation by V. Batchu
 https://medium.muz.li/10-tips-on-how-to-conduct-a-perfect-heuristic-evaluation-ae5f8f4b3257
-* How to conduct heuristic evaluation by Interaction Deisgn Foundation
+* How to conduct heuristic evaluation by Interaction Design Foundation
 https://www.interaction-design.org/literature/article/heuristic-evaluation-how-to-conduct-a-heuristic-evaluation
 * Template by Rutger University’s
 http://aspoerri.comminfo.rutgers.edu/Teaching/InfoVisOnline/HEtemplate.doc
 * Some more templates suggested by V. Batchu
 https://www.sampletemplates.com/business-templates/heuristic-evaluation-template.html
-* Severity Ratings for Usabiltiy Problems by NNgroup 
+* Severity Ratings for Usability Problems by NNgroup 
 https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/
 * Severity rating decision tree (from userfocus by Dr. David Travis) 
 https://www.userfocus.co.uk/articles/prioritise.html
 * Review of severity ratings 
 https://medium.com/@courtneyjordan/every-expert-has-a-severity-scale-which-is-most-effective-2eeb3e2f21ad
 
-* (Advanced topic: rater’s inter-relibability issue on severity ratings) 
+* (Advanced topic: rater’s inter-reliability issue on severity ratings) 
 https://www.usability.gov/get-involved/blog/2005/10/judging-the-severity-of-usability-issues.html
 
 ---
@@ -87,11 +87,6 @@ https://www.usability.gov/get-involved/blog/2005/10/judging-the-severity-of-usab
 
 ---
 
-# Discussion for next week
-- Topic: human research
-- Reading01: [Of the origin of the our ideas by in A TREATISE OF HUMAN NATURE, by D. Hume](https://www.gutenberg.org/files/4705/4705-h/4705-h.htm#link2H_4_0006) 
-- Reading02: [Husserl, intersubjectivity, and anthropology, by Alessandro Duranti]
-- Question to start: How can we know about human or "user"?
 
 
 
