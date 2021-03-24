@@ -7,9 +7,10 @@
 
 ----
 ## 1. introduction
-Well, I suspect that you are interested in UX design as a career - so I will help you to be prepared for that.
+Well, I believe that you are interested in UX design as a career - so I will help you to be prepared for that.
 
 - about ux: Psychology of everyday things (have you ever felt frustrated by any product, what/when/why?) 
+- about ux job: what ux professionals do?
 - about the course: learning objectives and grading rubrics, and assignment/project
 - about yourself + classmates -- please complete [welcome survey](https://forms.gle/9ggAU6Xz9X2jXosc9)
 - about the instructor
