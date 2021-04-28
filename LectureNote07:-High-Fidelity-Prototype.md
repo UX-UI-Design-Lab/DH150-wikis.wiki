@@ -34,15 +34,15 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 
 We will have some student volunteers to show how to use the prototyping tools (tentative schedule):
 
-AdobeXD (3:10 - 3:40) Julia Wood
+AdobeXD (4:00-4:20)
 
-Invision Studio (3:40 - 4:00) --?
+Invision Studio (4:20 - 4:40)
 
-Figma (4:00 - 4:30) --?
+Figma (4:40 - 5:10)
 
-Sketch (4:30 - 4:45)  --?
+Sketch (5:10 - 5:30) 
 
-Framer --?
+Framer (5:30 - 5:50)
 
 
 * How to start, create one screen (ex. artboard, contents, ...)
@@ -84,6 +84,7 @@ Let's have some time to check everyone can finish the interactive quiz show acti
 https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive-walkthrough
 
 ----
+
 ## High-fidelity Prototype
 
 [rubrics here](https://docs.google.com/document/d/1LltO1JjHY3sNvBx4Td5mKKoV5-ZhzHtby1V2-4lPnSo/edit?usp=sharing)
