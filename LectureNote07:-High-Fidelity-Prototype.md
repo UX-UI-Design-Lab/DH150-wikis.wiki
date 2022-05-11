@@ -34,15 +34,15 @@ https://www.nngroup.com/videos/just-enough-prototypes/
 
 We will have some student volunteers to show how to use the prototyping tools (tentative schedule):
 
-AdobeXD (4:00-4:20)
+AdobeXD 
 
-Invision Studio (4:20 - 4:40)
+Invision Studio 
 
-Figma (4:40 - 5:10)
+Figma 
 
-Sketch (5:10 - 5:30) 
+Sketch 
 
-Framer (5:30 - 5:50)
+Framer 
 
 
 * How to start, create one screen (ex. artboard, contents, ...)
@@ -88,7 +88,3 @@ https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive
 ## High-fidelity Prototype
 
 [rubrics here](https://docs.google.com/document/d/1LltO1JjHY3sNvBx4Td5mKKoV5-ZhzHtby1V2-4lPnSo/edit?usp=sharing)
-
-1) Part1: Screen Designs + impression test + color-contrast check
-2) Part2: Add Interaction
-3) Part3: (extra credit) Usability testing
